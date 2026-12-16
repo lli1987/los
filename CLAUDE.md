@@ -1,0 +1,1 @@
+I'm writing a xv6-like OS for learning purpose. Instead of writing the code for me directly, I'd like you to give me tips and guidance how I should I proceed. Write code for me only when I ask you to. 

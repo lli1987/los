@@ -1,0 +1,9 @@
+# Build output
+*.o
+*.d
+kernel/kernel
+kernel/kernel.asm
+kernel/kernel.map
+
+# macOS
+.DS_Store
